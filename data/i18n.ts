@@ -109,6 +109,17 @@ export interface Dictionary {
       { title: string; subtitle: string },
     ];
   };
+  ingredientsPage: {
+    processEyebrow: string;
+    processTitle: string;
+    processSteps: [
+      { title: string; desc: string },
+      { title: string; desc: string },
+      { title: string; desc: string },
+      { title: string; desc: string },
+    ];
+    shopWithThis: string;
+  };
   reviews: {
     title: string;
   };
@@ -384,6 +395,29 @@ export const DICTIONARY: Record<Locale, Dictionary> = {
         { title: "Kesar", subtitle: "Pampore, Kashmir" },
         { title: "Khus", subtitle: "Wild vetiver, North India" },
       ],
+    },
+    ingredientsPage: {
+      processEyebrow: "THE PROCESS",
+      processTitle: "From harvest to bottle",
+      processSteps: [
+        {
+          title: "Harvest",
+          desc: "Dawn-picked mogra, rose, roots, and spice, gathered at peak aroma from Madurai, Pushkar, Pampore, and the Malabar hills.",
+        },
+        {
+          title: "Hydro-distillation in copper deg",
+          desc: "Petals and roots are slowly hydro-distilled in Kannauj copper deg-bhapka stills—no synthetic shortcuts.",
+        },
+        {
+          title: "Resting",
+          desc: "The distillate is cold-macerated and left to rest for 60 days so floral and resinous notes settle and round.",
+        },
+        {
+          title: "Bottling",
+          desc: "Small batches are hand-filled in Mumbai, then sealed for humid Indian weather.",
+        },
+      ],
+      shopWithThis: "Shop scents with this",
     },
     reviews: {
       title: "Notes from our community",
@@ -687,6 +721,29 @@ export const DICTIONARY: Record<Locale, Dictionary> = {
         { title: "केसर", subtitle: "पाम्पोर, कश्मीर" },
         { title: "खस", subtitle: "उत्तर भारत की जड़ें" },
       ],
+    },
+    ingredientsPage: {
+      processEyebrow: "प्रक्रिया",
+      processTitle: "फसल से बोतल तक",
+      processSteps: [
+        {
+          title: "फसल",
+          desc: "भोर में चुना मोगरा, गुलाब, जड़ें और मसाले—जब सुगंध सबसे गहरी होती है, मदुरै, पुष्कर, पाम्पोर और मालाबार से।",
+        },
+        {
+          title: "तांबे के देग में जल-आसवन",
+          desc: "फूल और जड़ें कन्नौज की धीमी देग-भपका विधि से आसवित होती हैं, बिना किसी सिंथेटिक शॉर्टकट के।",
+        },
+        {
+          title: "विश्राम",
+          desc: "आसवन को 60 दिनों तक ठंडा रखा जाता है ताकि फूलों और राल की सुगंध बैठे और गोल हो जाए।",
+        },
+        {
+          title: "बोतलीकरण",
+          desc: "मुंबई में छोटे बैच हाथ से भरे जाते हैं, भारतीय मौसम के लिए सील करके।",
+        },
+      ],
+      shopWithThis: "इस सामग्री वाली सुगंध देखें",
     },
     reviews: {
       title: "हमारे समुदाय के अनुभव",

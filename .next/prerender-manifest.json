@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "620d4ab32c5f51e7ca6eeea537864bf9",
-    "previewModeSigningKey": "655f289b6db60817f1cd85ba6c99ca3b9d68bee26396ce01eb960668c64e7357",
-    "previewModeEncryptionKey": "b5c4a70d494007691d18bc2cf0a0e1826deccb56c98d8cb333e59ace5c42cd85"
-  }
-}
+{"version":4,"routes":{"/product/mogra-mist":{},"/product/gulab-dusk":{},"/product/chandan-noon":{},"/product/khus-rain":{},"/product/kesar-nights":{},"/product/elaichi-chai":{},"/product/discovery-set":{},"/product/mogra-pure-attar":{},"/product/gulab-jaan":{},"/product/kewda-bloom":{},"/product/chameli-evening":{},"/product/oud-sultanate":{},"/product/deodar-dawn":{},"/product/sandal-silk":{},"/product/neem-breeze":{},"/product/pudina-mist":{},"/product/nimbu-grove":{},"/product/laung-ember":{},"/product/kali-mirch-noir":{},"/product/jaiphal-night":{},"/product/kesar-kulfi":{},"/product/badam-halwa":{},"/product/gulkand-cream":{},"/product/rose-majlis":{},"/product/oud-ruh":{},"/product/gulab-attar":{},"/product/khus-attar":{},"/product/mitti-attar":{},"/product/parijat-dawn":{},"/product/champa-noon":{},"/product/rajnigandha-mist":{},"/product/nargis-breeze":{},"/product/devadaru-dusk":{},"/product/shisham-shade":{},"/product/loban-ember":{},"/product/agarwood-trail":{},"/product/tejpatta-warmth":{},"/product/dalchini-dusk":{},"/product/saffron-velvet":{},"/product/tulsi-dew":{},"/product/gondhoraj-bloom":{},"/product/khasra-rain":{},"/product/noor-mahal":{},"/product/mehfil-oud":{},"/product/kewda-attar":{},"/product/hina-attar":{},"/product/pista-rabri":{},"/product/jaggery-amber":{}},"dynamicRoutes":{"/product/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/product/[slug]","routeRegex":"^\\/product\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"86074191c514f4de2bc10f2c1cb3ae02","previewModeSigningKey":"9ef06f400b8f9d64758acfd5d8ef358e106ed7b82825d1d7e6643fa123fbd387","previewModeEncryptionKey":"2c583619d44296131a9a894a1238c3588762a0f3eccee57334df747fb5071a15"}}
